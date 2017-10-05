@@ -1,5 +1,7 @@
 When it comes to cowboy boots, there never seems to be a shortage of exotic leathers chosen by boot manufacturers. The rise in using caiman leather for boots is owed to a number of benefits that other exotic leathers rarely seem to provide. Whether you're looking for caiman boots because they're trendy or hard-wearing, the Internet provides a wealth of information and numerous merchants that you can shop through to find the perfect fit. What makes these boots so deliciously popular?
-![Cool Caiman Boots](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimage.sportsmansguide.com%2Fadimgs%2Fl%2F6%2F655427m2_ts.jpg&imgrefurl=https%3A%2F%2Fwww.sportsmansguide.com%2Fproduct%2Findex%2Fcircle-g-by-corral-men039s-caiman-belly-square-toe-cowboy-boots%3Fa%3D1875488&docid=W9rcG1VXrcN-VM&tbnid=9ajAOiK7zaXbjM%3A&vet=10ahUKEwi69NeeotjWAhUJ0IMKHSyzAHUQMwiNAigEMAQ..i&w=1155&h=1155&bih=637&biw=1366&q=caiman%20cowboy%20boots&ved=0ahUKEwi69NeeotjWAhUJ0IMKHSyzAHUQMwiNAigEMAQ&iact=mrc&uact=8)
+
+![Cool Caiman Cowboy Boots](https://www.tackroominc.com/images/products/western-boots/mens-western-boots/mens-exotic-leather-boots/Cinch-Classoc-Boot-CFM146.jpg)
+
 
 **1. Caiman hide is easier to come by.**
 
