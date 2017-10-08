@@ -1,1 +1,1 @@
-Welcome to the exoticleather wiki!
+Welcome to the exotic leather wiki! Here we are striving to provide useful insights and general knowledge in regards to cowboy boots crafted from exotic leather products such as stingray skin as well as other types of fine exotic animal hides. Weather it is snakeskin or ostrich hide we will be discussing it!
