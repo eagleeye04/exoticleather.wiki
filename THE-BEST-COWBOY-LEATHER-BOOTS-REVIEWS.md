@@ -5,6 +5,7 @@ Cowboy leather boots are very popular among most consumers. The boots are ideal 
 
 
 Ariat Men's Rambler boots boast of a full-leather construction that make them functional and durable. The manufacturer has incorporated colorful stitching to make the boots one of a kind. The style of the boots is another thing that will make you to fall in love with them repeatedly. The square toe that accompanied the boots ensures that there is extra space to avoid any form of struggling while wearing them. They also come with ATS foot bed that promotes on the comfort of the boots whenever they are in use. If you have been looking for boots for any occasion then you can bank on this brand. The shipping and quality of the boots will also not disappoint you in the end. Furthermore, the boots can be combined with different outfits to make stand out from the crowd.
+![ cowboy boot collection](http://b-i.forbesimg.com/larryolmsted/files/2013/12/Heritage-Main.jpg)
 
 
 ## **Ariat Men's Sport Western**
@@ -18,7 +19,7 @@ The boots have been designed with a four layer foot bed, which makes them comfor
 
 The cowboy boot come with an elegant look that make them ideal for any occasion. The boots are black in color hence they can be worn for different occasions and with different outfits depending on one’s taste and preference. The boots have a small shaft height as well as round roper toe. It is designed with genuine leather thus will last for decades. Individuals who are looking for budget friendly boots can consider this brands to save some little amount of cash in the end.
 
-
+![old worn cowboy boot](http://2.bp.blogspot.com/-PkMRYvysPxI/TaM3BOr82rI/AAAAAAAAASU/FfQ2feqnCUc/s1600/IMG00770-20110411-0853.jpg)
 ## **Ariat Men's Work hog Wide Square Toe Work Boot**
 
 
