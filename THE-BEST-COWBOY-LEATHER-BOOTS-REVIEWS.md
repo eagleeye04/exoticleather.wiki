@@ -5,6 +5,7 @@ Cowboy leather boots are very popular among most consumers. The boots are ideal 
 
 
 Ariat Men's Rambler boots boast of a full-leather construction that make them functional and durable. The manufacturer has incorporated colorful stitching to make the boots one of a kind. The style of the boots is another thing that will make you to fall in love with them repeatedly. The square toe that accompanied the boots ensures that there is extra space to avoid any form of struggling while wearing them. They also come with ATS foot bed that promotes on the comfort of the boots whenever they are in use. If you have been looking for boots for any occasion then you can bank on this brand. The shipping and quality of the boots will also not disappoint you in the end. Furthermore, the boots can be combined with different outfits to make stand out from the crowd.
+
 ![ cowboy boot collection](http://b-i.forbesimg.com/larryolmsted/files/2013/12/Heritage-Main.jpg)
 
 
